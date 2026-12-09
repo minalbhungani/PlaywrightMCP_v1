@@ -1,0 +1,8 @@
+{
+    "first_name": "John",
+    "last_name": "Doe",   
+    "postal_code": "12345",
+    "empty_first_name": "",
+    "empty_last_name": "",    
+    "invalid_postal_code": "abcde"
+}
